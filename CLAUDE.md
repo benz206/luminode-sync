@@ -21,8 +21,10 @@ crates/light_engine   — effect scheduler, lighting plan parser, beat/cue trigg
 crates/pi_output      — LED output (ws2812 on ARM Linux, ASCII sim elsewhere)
 apps/beatmap-cli      — offline CLI: generate / scan / inspect / validate / auth
 apps/lightd           — runtime daemon
+apps/leds             — standalone LED client for the beatmap service (own Cargo.lock, outside the workspace)
 config/               — lightd.toml and plans/default.toml (deploy to Pi)
 deploy/               — systemd service file + deploy.sh
+pcb/                  — KiCad board design
 ```
 
 ## Build & run
