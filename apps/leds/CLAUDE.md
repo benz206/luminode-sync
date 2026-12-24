@@ -41,7 +41,7 @@ SPOTIFY_TOKEN_FILE=/home/pi/.local/share/luminode-sync/spotify_token.json
 SPOTIFY_CLIENT_ID=<your-spotify-client-id>
 ```
 
-The Spotify token file is generated once by `beatmap-cli auth --client-id <id>` from the luminode-sync repo.
+The Spotify token file is generated once by `beatmap-cli auth --client-id <id>` from the repo root.
 
 Alternatively, set these as environment variables in the systemd unit file.
 
@@ -73,7 +73,7 @@ electric blue · hot magenta · teal · amber · purple · coral
 Run once to populate the beatmap service with all locally-saved tracks:
 
 ```bash
-cd ../luminode-sync
+cd ../..
 SPOTIFY_CLIENT_ID=xxx SPOTIFY_CLIENT_SECRET=yyy \
 LUMINODE_URL=https://luminode.bzhou.ca \
 python scripts/seed_beatmaps.py

@@ -21,7 +21,7 @@ It’s one compiled binary:
 Rust project:
 
 ```
-~/luminode/
+~/luminode-sync/apps/leds/
 ├── Cargo.toml
 ├── Cargo.lock
 ├── src/
@@ -46,14 +46,14 @@ systemd service:
 ## 1) Build the Rust binary
 
 ```bash
-cd ~/luminode
+cd ~/luminode-sync/apps/leds
 cargo build --release
 ```
 
 Output:
 
 ```
-~/luminode/target/release/leds
+~/luminode-sync/apps/leds/target/release/leds
 ```
 
 ## 2) Test the binary manually
@@ -61,7 +61,7 @@ Output:
 WS2812B access requires root:
 
 ```bash
-sudo ~/luminode/target/release/leds
+sudo ~/luminode-sync/apps/leds/target/release/leds
 ```
 
 Stop with `Ctrl+C`.
@@ -69,7 +69,7 @@ Stop with `Ctrl+C`.
 ## 3) Install the binary system-wide
 
 ```bash
-sudo cp ~/luminode/target/release/leds /usr/local/bin/leds
+sudo cp ~/luminode-sync/apps/leds/target/release/leds /usr/local/bin/leds
 sudo chmod +x /usr/local/bin/leds
 ```
 
@@ -129,7 +129,7 @@ journalctl -u leds.service -f
 ## Updating the Rust code
 
 ```bash
-cd ~/luminode
+cd ~/luminode-sync/apps/leds
 cargo build --release
 sudo cp target/release/leds /usr/local/bin/leds
 sudo systemctl restart leds.service
